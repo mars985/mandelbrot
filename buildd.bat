@@ -1,0 +1,4 @@
+cmake 
+cmake -B build -G "MinGW Makefiles"
+cmake --build build
+build\mandelbrot.exe

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(mandelbrot LANGUAGES CXX)
+find_package(SFML 3 REQUIRED COMPONENTS Graphics Window System)
+add_executable(mandelbrot main.cpp)
+target_link_libraries(mandelbrot PRIVATE SFML::Graphics SFML::Window SFML::System)
